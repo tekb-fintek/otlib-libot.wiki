@@ -7,7 +7,7 @@ Programming - MetaTrader 4
 
 * Script
 * Indicator
-* Expert Adviser
+* Expert Adviser (EA)
 
 **Documentation**
 
@@ -28,6 +28,9 @@ Programming - MetaTrader 4
     * Indicator Lines
 * **Interactive Elements**
     * Expert Configuration Wizard
+        * EA Description
+        * Interactive Configuration of Program Input Parameters
+        * EA Permissions
     * Order Mangagement
     * External GUI Toolkits (DLL)
     * Strategy Tester
