@@ -5,13 +5,13 @@ Indicators - Stochastic Oscillator
 
 # Availability
 
-The Stochastic Oscillator (STO) is avialable as a feature of the
+The Stochastic Oscillator (STO) is available as a feature of the
 MetaQuotes MetaTrader 4 platform. The source code for the STO
 indicator may be viewed in the MetaTrader 4 platform MetaEditor.
 
 # Synopsis
 
-The STO indicator is configured with three data prameters:
+The STO indicator is configured with three data parameters:
 * K Period
 * D Period
 * Slowing Period
@@ -22,7 +22,7 @@ indicator's data window. The data coordinates of the _Main_ chart line
 are calculated as a percentage of:
 
 1. Difference of market tick _close_ and _low_ rates (Numerator)
-2. Diference of market tick _high_ and _low_ rates (Denominator)
+2. Difference of market tick _high_ and _low_ rates (Denominator)
 
 The percentage is calculated individually, for each market tick to
 which the indicator is applied.
@@ -42,13 +42,13 @@ line, over duration `D`.
 The STO indicator, in applications, _may_ serve to provide an
 estimation of market rate reversal events. Frequently, when a market 
 rate reversal _may be_ beginning, the STO indicator's _Main_ and
-_Signal_ lines _may_ begin a trend of geometric convergance. Following
-an actual market rate reversal, the the STO indicator's _Main_ and
+_Signal_ lines _may_ begin a trend of geometric convergence. Following
+an actual market rate reversal, the STO indicator's _Main_ and
 _Signal_ lines _may_ geometrically diverge. The geometric divergence
 generally _may_ continue until the market rate trend has lost its
-initial momentum - at which time the indicator's _Main_ and _Signal_
-lines may begin to diverge, possibly towards a subsequent market rate
-reversal.
+initial trading momentum - at which time, the indicator's _Main_ and 
+_Signal_lines may begin to diverge, possibly towards a subsequent market 
+rate reversal.
 
 Following a market rate reversal, the numeric magnitude of the
 geometric divergence of the STO indicator _Main_ an _Signal_ lines
@@ -56,15 +56,15 @@ _may_ serve to represent a quality of _strength of reversal_. During
 a geometrically acute trend, the STO indicator _Main_ and _Signal_
 lines may diverge more distinctly than for a geometrically shallow
 trend, or in any duration of a characteristically _indecisive_
-character of market trading.
+characteristic of market trading.
 
 As a manner of a limitation of the applications of the STO indicator:
 When the indicator's _Main_ and _Signal_ lines have traversed into the
 _upper percentile_ or _lower percentile_ of the chart's data area, the
 strength of any subsequent market rate reversals may not be clearly
-indicated in the chart. For any subesquent _indecisive_ market trading
+indicated in the chart. For any subsequent _indecisive_ market trading
 in that duration, the signal produced of the indicator may seem
-characterisically _ambiguous_ until the indicator's _Main_ and _Signal_
+characteristically _ambiguous_ until the indicator's _Main_ and _Signal_
 lines will have traversed into the _medium percentile_ of the
 indicator's data area.
 
