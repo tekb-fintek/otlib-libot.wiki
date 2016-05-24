@@ -19,7 +19,7 @@ Mechanical Trading - MetaTrader 4, MQL4
 
 * Order Properties
 
-    * Buy, Sell [Limit/Stop] (`cmd`)
+    * Buy, Sell and Limit/Stop (`cmd`)
 
         * Selection of `cmd` value may be derived according to (both)
 
@@ -47,7 +47,7 @@ Mechanical Trading - MetaTrader 4, MQL4
 
         * _Magic Number_ (metadata, program specified)
 
-* **Return Value:** _Ticket Number_ for initilized order, or `-1` on error
+* **Return Value:** _Ticket Number_ for open order, or `-1` on error
 
 * **See also**
 
