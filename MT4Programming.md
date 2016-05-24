@@ -25,6 +25,7 @@ Programming - MetaTrader 4
     * Expert Adviser Events: `OnInit`, `OnTick`, `OnTimer`, `OnChartEvent`, `OnTester`, `OnDeinit`
     * Further Information
         * [Program Running][running] - MQL4 Reference
+        * [Client Terminal Events][event_fire] - MQL4 Reference
         * [Event Handling Functions][events] - MQL4 Reference
 * **Visuals**
     * Chart Objects
@@ -39,6 +40,10 @@ Programming - MetaTrader 4
     * Strategy Tester
 * **Complex Platform/Program Elements**
     * Timers
+        * Further Information
+            * [Event Handling Functions][events] - MQL4 Reference
+            * [`EventSetTimer`][eventsettimer] - MQL4 Referece
+            * [Event Functions][event_fire] - MQL4 Reference
     * Orders
     * Accounting
     * Signals and Subscriptions
@@ -102,3 +107,6 @@ Programming - MetaTrader 4
 
 [running]: https://docs.mql4.com/runtime/running "Program Running - MQL4 Reference"
 [events]: https://docs.mql4.com/basis/function/events "Event Handling Functions - MQL4 Reference"
+[eventfunctions]: https://docs.mql4.com/eventfunctions "Event Functions - MQL4 Reference"
+[event_fire]: Client Terminal Events "Client Terminal Events - MQL4 Reference"
+[eventsetttimer]: https://docs.mql4.com/eventfunctions/eventsettimer "EventSetTimer - MQL4 Referece"
