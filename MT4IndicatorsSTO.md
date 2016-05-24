@@ -5,9 +5,9 @@ Indicators - Stochastic Oscillator
 
 # Availability
 
-The Stochastic Oscillator (STO) is avialable as feature of the
+The Stochastic Oscillator (STO) is avialable as a feature of the
 MetaQuotes MetaTrader 4 platform. The source code for the STO
-indicator may be viewed in the MetaTrader 4 MetaEditor.
+indicator may be viewed in the MetaTrader 4 platform MetaEditor.
 
 # Synopsis
 
@@ -64,7 +64,7 @@ _upper percentile_ or _lower percentile_ of the chart's data area, the
 strength of any subsequent market rate reversals may not be clearly
 indicated in the chart. For any subesquent _indecisive_ market trading
 in that duration, the signal produced of the indicator may seem
-characterisically _ambiguous_ ntil the indicator's _Main_ and _Signal_
+characterisically _ambiguous_ until the indicator's _Main_ and _Signal_
 lines will have traversed into the _medium percentile_ of the
 indicator's data area.
 
