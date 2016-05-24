@@ -4,8 +4,11 @@ Mechanical Trading - MetaTrader 4, MQL4
 # Overview
 
 * Autotrading
-* Expert Advisors, Scripts, and Indicators
-* Signal Subscriptions
+    * Platform Permissions
+    * Event Sources
+        * Expert Advisors, Scripts, and Indicators
+            * See Also: [MT4Programming][MT4Programming]
+        * Signal Subscriptions
 
 # Function `OrderSend`
 
@@ -26,6 +29,8 @@ Mechanical Trading - MetaTrader 4, MQL4
             1. Current Market Buy/Sell (Ask/Offer) Rates (`Pm`)
 
             2. Order Price (`Po`)
+
+            3. Requesetd Buy/Sell Action
 
         * If `Pm ~ Po`, then no Limit/Stop
 
@@ -62,3 +67,6 @@ Mechanical Trading - MetaTrader 4, MQL4
     * `OrderModify`
 
     * `OrderClose`
+
+
+[MT4Programming]: ./MT4Programming.md "Programming - MetaTrader 4"
