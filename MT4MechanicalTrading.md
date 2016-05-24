@@ -69,4 +69,4 @@ Mechanical Trading - MetaTrader 4, MQL4
     * `OrderClose`
 
 
-[MT4Programming]: ./MT4Programming.md "Programming - MetaTrader 4"
+[MT4Programming]: ./MT4Programming "Programming - MetaTrader 4"
