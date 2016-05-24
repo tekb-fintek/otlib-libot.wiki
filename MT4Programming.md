@@ -23,6 +23,9 @@ Programming - MetaTrader 4
     * Script Events: `OnInit`, `OnStart`, `OnDeinit`
     * Indicator Events: `OnInit`, `OnCalculate`, `OnTimer`, `OnChartEvent`, `OnDeinit`
     * Expert Adviser Events: `OnInit`, `OnTick`, `OnTimer`, `OnChartEvent`, `OnTester`, `OnDeinit`
+    * Further Information
+        * [Program Running][running] - MQL4 Reference
+        * [Event Handling Functions][events] - MQL4 Reference
 * **Visuals**
     * Chart Objects
     * Indicator Lines
@@ -98,3 +101,4 @@ Programming - MetaTrader 4
 (TBD)
 
 [running]: https://docs.mql4.com/runtime/running "Program Running - MQL4 Reference"
+[events]: https://docs.mql4.com/basis/function/events "Event Handling Functions - MQL4 Reference"
