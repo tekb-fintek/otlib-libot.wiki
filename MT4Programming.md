@@ -1,0 +1,91 @@
+Programming - MetaTrader 4
+==========================
+
+**Platform:** MetaTrader 4
+
+# MetaTrader 4 Program Kinds
+
+* Script
+* Indicator
+* Expert Adviser
+
+**Documentation**
+
+* [Program Running][running] - MQL4 Reference
+
+# Program Structure
+
+* Buffers
+* Events
+* Visuals
+    * Chart Objects
+    * Indicator Lines
+* Interactive Elements
+    * Expert Configuration Wizard
+    * Order Mangagement
+    * External GUI Toolkits (DLL)
+    * Strategy Tester
+* Complex Platform/Program Elements
+    * Timers
+    * Orders
+    * Accounting
+    * Signals and Subscriptions
+    * File Resources
+    * HTTP Resources
+
+# Program Execution
+
+* Events
+* `IsStopped`
+* `ExpertRemove`
+* Errors
+    * Error Kinds
+    * Logging and Reporting
+* Permissions
+
+# MQL4 Project Kinds
+
+**Context:** MQL Wizard (`File -> New` Menu Item)
+
+* Expert Advisor
+* Custom Indicator
+* Script
+* Library
+* Include File
+* Class Definition
+
+# Component-Oriented Development
+
+## General Concepts - Component-Oriented Development
+
+* Component Source Code Availability
+* Component Distribution
+* Component Installation
+* On-Site Issue Tracking
+* Component Updates
+
+## Component-Oriented Development with MetaTrader 4
+
+### Interactive Tools
+
+* MetaEditor
+* Strategy Tester
+* MetaTrader 4 Platform GUI (Desktop Platforms)
+
+### Automated Tools
+
+* MQL4 Compiler
+
+### VPS Tools
+
+(TBD)
+
+# MQL4 Similarity to C++
+
+(TBD)
+
+# Other Trading Platforms
+
+(TBD)
+
+[running]: https://docs.mql4.com/runtime/running "Program Running - MQL4 Reference"
