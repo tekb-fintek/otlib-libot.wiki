@@ -15,17 +15,23 @@ Programming - MetaTrader 4
 
 # Program Structure
 
-* Buffers
-* Events
-* Visuals
+* **Buffers**
+    * `ArraySetAsSeries`
+    * `IndicatorBuffers`
+    * `SetIndexBuffer`
+* **Events**
+    * Script Events: `OnInit`, `OnStart`, `OnDeinit`
+    * Indicator Events: `OnInit`, `OnCalculate`, `OnTimer`, `OnChartEvent`, `OnDeinit`
+    * Expert Adviser Events: `OnInit`, `OnTick`, `OnTimer`, `OnChartEvent`, `OnTester`, `OnDeinit`
+* **Visuals**
     * Chart Objects
     * Indicator Lines
-* Interactive Elements
+* **Interactive Elements**
     * Expert Configuration Wizard
     * Order Mangagement
     * External GUI Toolkits (DLL)
     * Strategy Tester
-* Complex Platform/Program Elements
+* **Complex Platform/Program Elements**
     * Timers
     * Orders
     * Accounting
