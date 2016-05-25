@@ -34,12 +34,12 @@ User Support
 
 # Bibliography
 
-Open Trading Toolkit - User Support - Bibliography version 1.1: [text/plain edition](https://gist.github.com/spchamp/54341be9bc292938fee982b040010fc4)
+Open Trading Toolkit - User Support - Bibliography version 1.1 ([text/plain edition])(https://gist.github.com/spchamp/54341be9bc292938fee982b040010fc4)
 
 **Topics**
 
-* Mathematics and Logic
-* Cryptocurrency
-* Networking and Security
-* Microeconomics, Macroeconomics, and Trade Applications
-* Sustainable Development
+* [Mathematics and Logic](./UserSupportBibMLogic)
+* [Cryptocurrency](./UserSupportBibBTCCurve)
+* [Networking and Security](./UserSupportBibNetSec)
+* [Microeconomics, Macroeconomics, and Trade Applications](./UserSupportBibEconTrade)
+* [Sustainable Development](./UserSupportBibSustDev)
