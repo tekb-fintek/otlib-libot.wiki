@@ -12,7 +12,7 @@ Welcome to the [otlib-libot][libot] wiki!
 
 **Correlated Projects**
 
-* [Open Trading Toolkit - libot Wiki][libot-wiki]
+* [Open Trading Toolkit - libot][libot]
 * [Open Trading Toolkit - Documentation Library][otlib-doc]
 * [Open Trading Toolkit - Project Web Resources][otlib-site]
 
