@@ -1,5 +1,5 @@
-User Support
-============
+Open Trading Toolkit - User Support
+===================================
 
 # Generic Principles of Technical Systems
 
