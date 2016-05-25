@@ -1,3 +1,6 @@
+Open Trading Toolkit - User Support - Bibliography - Mathematics and Logic
+==========================================================================
+
 Alencar, Marcelo S. _Information Theory_. New York: Momentum Press, 2015\. https://www.safaribooksonline.com/library/view/information-theory/9781606505281/.
 
 Anton, Howard. _Elementary Linear Algebra_. 11th edition. Hoboken, NJ: Wiley, 2013\. https://www.safaribooksonline.com/library/view/elementary-linear-algebra/9781118434413/.
