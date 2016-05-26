@@ -47,18 +47,18 @@ an actual market rate reversal, the STO indicator's _Main_ and
 _Signal_ lines _may_ geometrically diverge. The geometric divergence
 generally _may_ continue until the market rate trend has lost its
 initial trading momentum - at which time, the indicator's _Main_ and 
-_Signal_lines may begin to diverge, possibly towards a subsequent market 
-rate reversal.
+_Signal_ lines may begin to geometrically converge, _possibly_ towards 
+a subsequent market rate reversal.
 
 Following a market rate reversal, the numeric magnitude of the
 geometric divergence of the STO indicator _Main_ an _Signal_ lines
-_may_ serve to represent a quality of _strength of reversal_. During
-a geometrically acute trend, the STO indicator _Main_ and _Signal_
-lines may diverge more distinctly than for a geometrically shallow
-trend, or in any duration of a characteristically _indecisive_
-characteristic of market trading.
+_may_ serve as to represent a quality of _strength of reversal_. 
+During a geometrically acute trend, the STO indicator _Main_ and 
+_Signal_ lines may diverge more distinctly than for a geometrically 
+shallow trend, or in any duration of a characteristically _indecisive_
+duration of market trading.
 
-As a manner of a limitation of the applications of the STO indicator:
+As a manner of a limitation for applications of the STO indicator:
 When the indicator's _Main_ and _Signal_ lines have traversed into the
 _upper percentile_ or _lower percentile_ of the chart's data area, the
 strength of any subsequent market rate reversals may not be clearly
