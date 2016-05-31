@@ -1,5 +1,5 @@
-OTLIIB Reference Manual
-=======================
+OTLIB Reference Manual
+======================
 
 # OTLIB Applications Reference
 
