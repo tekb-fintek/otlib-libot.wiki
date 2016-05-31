@@ -13,6 +13,7 @@ OTLIB Reference Manual
     * Ed. Note: cf. Project structure at GitHub
     * Ed. Note: cf. Platforms & Toolchain Availability
 
+----
 
 ### Developing the OTLIB Reference Manual
 
@@ -74,6 +75,9 @@ OTLIB Reference Manual
         * Editorial Processes
         * Publication - Processes - Media Distribution
         * Social Networking and Media Availability
+
+
+----
 
 ## Primary Topics
 
