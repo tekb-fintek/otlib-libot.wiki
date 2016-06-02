@@ -29,6 +29,6 @@ Saha, A, N Manna, and Surajit Mandal. _Information Theory Coding and Cryptograph
 
 Van Wyk, Kenneth R., and Richard Forno. _Incident Response_. 1st ed. Sebastopol, Calif: O’Reilly, 2001\. https://www.safaribooksonline.com/library/view/incident-response/0596001304/.
 
-Williamson, Graham, ed. _Identity Management: A Primer_. Lewisville, Tex: MC Press, 2009\. https://www.safaribooksonline.com/library/view/identity-management-a/9781583470930/https://www.safaribooksonline.com/library/view/identity-management-a/9781583470930/.
+Williamson, Graham, ed. _Identity Management: A Primer_. Lewisville, Tex: MC Press, 2009\. https://www.safaribooksonline.com/library/view/identity-management-a/9781583470930/.
 
 Wu, C.H., and J.D. Irwin. _Introduction to Computer Networks and Cybersecurity_. CRC Press, 2015\. https://www.safaribooksonline.com/library/view/introduction-to-computer/9781466572133/.
