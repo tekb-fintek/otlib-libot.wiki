@@ -19,7 +19,7 @@ Micouin, Patrice. _Model Based Systems Engineering: Fundamentals and Methods_, 2
 
 Miri, Ali, ed. _Advanced Security and Privacy for RFID Technologies_. Hershey, PA: Information Science Reference, 2013\. https://www.safaribooksonline.com/library/view/advanced-security-and/9781466636859/.
 
-Mogollon, Manuel. _Cryptography and Security Services: Mechanisms and Applications_. Hershey, PA: CyberTech Publ, 2007\. https://www.safaribooksonline.com/library/view/cryptography-and-security/9781599048376/https://www.safaribooksonline.com/library/view/cryptography-and-security/9781599048376/.
+Mogollon, Manuel. _Cryptography and Security Services: Mechanisms and Applications_. Hershey, PA: CyberTech Publ, 2007\. https://www.safaribooksonline.com/library/view/cryptography-and-security/9781599048376/.
 
 Oram, Andy, and John Viega, eds. _Beautiful Security: Leading Security Experts Explain How They Think_. 1\. ed. Theory in Practice. Beijing: O’Reilly, 2009\. https://www.safaribooksonline.com/library/view/beautiful-security/9780596801786/.
 
