@@ -1,7 +1,7 @@
 Welcome to the [otlib-libot][libot] wiki!
 
 
-[libot]: https://github.com/otlib/otlib-libot "Open Trading Toolkit - Open Trading Library"
+[libot]: https://github.com/tekb-fintek/otlib-libot "Open Trading Toolkit - Open Trading Library"
 
 # Table of Contents
 
@@ -52,7 +52,7 @@ THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
-[libot]: https://github.com/otlib/otlib-libot "Open Trading Toolkit - Open Trading Library"
-[libot-wiki]: https://github.com/otlib/otlib-libot/wiki "Open Trading Toolkit - libot wiki"
-[otlib-doc]: https://github.com/otlib/otlib-doc "Open Trading Toolkit - Documentation Library"
-[otlib-site]: https://github.com/otlib/otlib.github.io "Open Trading Toolkit - Project Web Resources"
+[libot]: https://github.com/tekb-fintek/otlib-libot "Open Trading Toolkit - Open Trading Library"
+[libot-wiki]: https://github.com/tekb-fintek/otlib-libot/wiki "Open Trading Toolkit - libot wiki"
+[otlib-doc]: https://github.com/tekb-fintek/otlib-doc "Open Trading Toolkit - Documentation Library"
+[otlib-site]: https://github.com/tekb-fintek/otlib.github.io "Open Trading Toolkit - Project Web Resources"
